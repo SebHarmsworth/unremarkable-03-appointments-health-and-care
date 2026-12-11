@@ -1,0 +1,73 @@
+{
+  "name": "Alderway Wellbeing",
+  "tagline": "Time to talk through your wellbeing goals",
+  "description": "See how appointments work before deciding whether to get in touch.",
+  "theme": {
+    "preset": "calm-care"
+  },
+  "header_layout": "centred",
+  "footer_layout": "columns",
+  "mobile_call_bar": true,
+  "nav": [
+    {
+      "label": "Explore",
+      "children": [
+        {
+          "label": "Treatments",
+          "link": "/treatments/"
+        },
+        {
+          "label": "Team",
+          "link": "/team/"
+        },
+        {
+          "label": "New clients",
+          "link": "/new-clients/"
+        },
+        {
+          "label": "Prices",
+          "link": "/prices/"
+        }
+      ]
+    },
+    {
+      "label": "Book",
+      "link": "/book/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Ask about an appointment",
+    "link": "/book/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Alderway Wellbeing is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}
