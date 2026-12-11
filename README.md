@@ -2,6 +2,8 @@
 
 A fictional starting point for the appointments, health and care design family. Everything about Alderway Wellbeing is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-03-appointments-health-and-care/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-03-appointments-health-and-care/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Alderway Wellbeing home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Alderway Wellbeing home page on a phone" width="22%">
