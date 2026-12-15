@@ -9,7 +9,7 @@ A fictional starting point for the appointments, health and care design family. 
   <img src="docs/screenshots/phone.png" alt="Alderway Wellbeing home page on a phone" width="22%">
 </p>
 
-> **Time to talk through your wellbeing goals.** A ready-made website for small UK businesses, built on the Unremarkable design system and edited in your browser with Unremarkable CMS. No code needed.
+> **Physiotherapy, counselling and massage in Market Harborough.** A ready-made website for small UK businesses, built on the Unremarkable design system and edited in your browser with Unremarkable CMS. No code needed.
 
 ## Look and feel
 
@@ -21,8 +21,8 @@ A fictional starting point for the appointments, health and care design family. 
 
 ## What you get
 
-- **Accessible:** 0 accessibility errors on every page (axe, WCAG 2.2 AA), checked on phone and desktop. Keyboard friendly, with clear focus outlines.
-- **Fast:** Lighthouse mobile scores of 99 for performance, 100 for accessibility and 100 for best practice (home page, 10 December 2026).
+- **Accessible:** 0 accessibility errors in automated checks of every page (axe, WCAG 2.2 AA, 15 December 2026), on phone and desktop. Keyboard friendly, with clear focus outlines.
+- **Light:** static pages with very little JavaScript, and photos sized for each screen.
 - **Works everywhere:** phones to wide screens, and menus that work without JavaScript.
 - **UK essentials:** privacy, cookies and terms pages to fill in, business details in the footer, and a check that stops a half-finished site going live.
 - **Yours to run:** edit with Unremarkable CMS, host wherever you like, and keep your site and content in your own GitHub account.

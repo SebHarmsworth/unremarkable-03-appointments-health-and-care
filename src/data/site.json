@@ -1,7 +1,7 @@
 {
   "name": "Alderway Wellbeing",
-  "tagline": "Time to talk through your wellbeing goals",
-  "description": "See how appointments work before deciding whether to get in touch.",
+  "tagline": "Physiotherapy, counselling and massage in Market Harborough",
+  "description": "Physiotherapy, counselling and sports massage from registered practitioners in Market Harborough. See how a first visit works, then book when you are ready.",
   "theme": {
     "preset": "calm-care"
   },
@@ -27,12 +27,12 @@
         {
           "label": "Prices",
           "link": "/prices/"
+        },
+        {
+          "label": "Events",
+          "link": "/events/"
         }
       ]
-    },
-    {
-      "label": "Book",
-      "link": "/book/"
     },
     {
       "label": "About",
@@ -44,10 +44,15 @@
     }
   ],
   "main_action": {
-    "label": "Ask about an appointment",
+    "label": "Book a first appointment",
     "link": "/book/"
   },
-  "contact": {},
+  "contact": {
+    "email": "hello@alderwaywellbeing.example",
+    "phone": "01632 960214",
+    "address": "6 Church Court, Market Harborough LE16 9DD",
+    "hours": "Monday to Friday 8am to 7pm, Saturday 9am to 1pm"
+  },
   "footer": {
     "text": "Alderway Wellbeing is a fictional example.",
     "columns": [
@@ -69,5 +74,43 @@
         ]
       }
     ]
+  },
+  "motion": "subtle",
+  "business": {
+    "type": "MedicalClinic",
+    "street_address": "6 Church Court",
+    "locality": "Market Harborough",
+    "region": "Leicestershire",
+    "postal_code": "LE16 9DD",
+    "country": "GB",
+    "hours": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "days": [
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ],
+    "price_range": "£45 to £65",
+    "legal": {
+      "registered_name": "[fill in: registered company name | example: Alderway Wellbeing Ltd]",
+      "company_number": "[fill in: Companies House number | example: 00000000]",
+      "registered_office": "[fill in: registered office address | example: 6 Church Court, Market Harborough LE16 9DD]",
+      "registered_in": "[fill in: where registered | example: England and Wales]",
+      "regulator": "[fill in: regulators or professional bodies | example: HCPC (physiotherapists), BACP (counsellor), CNHC (massage therapist)]",
+      "registration_number": "[fill in: registration numbers, one per practitioner | example: PH000000]"
+    }
   }
 }
