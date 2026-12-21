@@ -37,7 +37,7 @@ Unremarkable design system (colours, type, spacing and components) → a Bulma 1
 1. On this template's page in GitHub, choose **Use this template → Create a new repository**. Pick your own GitHub account or organisation, and choose public or private to suit the host you'll use.
 2. Choose where your site will be hosted. [Choosing where your website is hosted](docs/hosting.md) compares the options; we don't recommend one. Check the provider's current terms yourself.
 3. Download Unremarkable CMS using the link you were given when you got it. Run `node start.mjs`, follow the setup in your browser, and connect your GitHub App to your new repository only. Each save in the editor is a commit to GitHub; your host decides when the live site updates.
-4. Optional, for developers: with Node 22, run `npm ci` and then `npm run build`. The finished site is in `dist`.
+4. Optional, for developers: with Node 24, run `npm ci` and then `npm run build`. The finished site is in `dist`.
 
 ## Make it yours
 
